@@ -1,0 +1,6 @@
+Model,Parameters,Mean Test Acc,Std Test Acc,Mean Time (s)
+a) Mean-Pooled Baseline,1280260,0.8893,0.0032,21.08
+b) Single-Kernel CNN (k=3),1292612,0.8925,0.0017,23.03
+"c) Multi-Kernel CNN (k=2,3,4)",1317828,0.8959,0.0026,26.96
+d) Single-Kernel Gated CNN (k=3),1304964,0.8945,0.0032,27.3
+"e) Multi-Kernel Gated CNN (k=2,3,4)",1354884,0.8959,0.0017,35.54

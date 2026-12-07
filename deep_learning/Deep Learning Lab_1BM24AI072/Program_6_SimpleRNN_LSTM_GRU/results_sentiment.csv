@@ -1,0 +1,7 @@
+Model,Parameters,Best Val Acc,Test Acc,Time (s)
+a) LSTM (mask_zero=True),673089,0.7955,0.797,45.64
+b) LSTM (mask_zero=False),673089,0.6545,0.6328,59.82
+"c) Stacked LSTM (2L, mask)",706113,0.8545,0.8386,100.76
+d) Bidirectional LSTM (mask),706177,0.847,0.839,173.34
+e) Bidirectional GRU (mask),690049,0.841,0.8398,152.58
+f) SimpleRNN (mask),648321,0.7715,0.7694,41.13

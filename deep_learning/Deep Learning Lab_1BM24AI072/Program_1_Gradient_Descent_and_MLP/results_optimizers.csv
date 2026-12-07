@@ -1,0 +1,16 @@
+optimizer,schedule,best_val_acc,test_acc,epochs,time_sec
+SGD,Constant,0.83,0.807,15,10.17
+SGD + Momentum,Constant,0.844,0.8215,15,11.81
+SGD + Nesterov,Constant,0.8515,0.835,15,12.91
+RMSprop,Constant,0.8595,0.8445,15,14.07
+Adam,Constant,0.8555,0.827,15,13.02
+SGD,ExponentialDecay,0.818,0.803,15,9.86
+SGD + Momentum,ExponentialDecay,0.8565,0.8415,15,13.04
+SGD + Nesterov,ExponentialDecay,0.85,0.8375,15,12.08
+RMSprop,ExponentialDecay,0.8725,0.852,15,12.8
+Adam,ExponentialDecay,0.867,0.8445,15,14.69
+SGD,CosineDecay,0.817,0.7945,15,12.4
+SGD + Momentum,CosineDecay,0.8565,0.844,15,12.43
+SGD + Nesterov,CosineDecay,0.8575,0.849,15,11.91
+RMSprop,CosineDecay,0.8785,0.8595,15,11.57
+Adam,CosineDecay,0.8745,0.857,15,13.18
